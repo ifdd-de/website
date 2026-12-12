@@ -3,7 +3,7 @@
 # forwards ifdd.de, www.ifdd.de and example.ifdd.de (see README.md).
 services:
   website:
-    image: "nginxinc/nginx-unprivileged:1.31.7-alpine-slim"
+    image: "nginx/nginx-unprivileged:1.31.11-alpine-slim"
     read_only: true
     tmpfs:
       - /tmp

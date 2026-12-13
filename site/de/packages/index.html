@@ -74,8 +74,9 @@ pip install ifdd-ts-core
 pip install sphinx-sbom-generator</code></pre>
     <p><code>ifdd-be-core</code> und <code>ifdd-ts-core</code> sind die Laufzeit der
     Dienste, die aus den Templates entstehen; die Templates bringen die passende
-    Version mit. Ihre Versionen folgen dem Schema <code>JJ.MM.N</code>: Jahr,
-    Monat und eine laufende Nummer. <code>sphinx-sbom-generator</code> ist ein
+    Version mit. Ihre Versionen folgen dem Schema <code>JJ.MM.XY</code>: Jahr,
+    Monat, X die Variante (0 Entwicklung/Demo, 1 erste prod-Variante, …) und
+    Y der Versuch; Releases vor 26.11.11 folgten <code>JJ.MM.N</code>. <code>sphinx-sbom-generator</code> ist ein
     eigenständiges Werkzeug und folgt Semantic Versioning.</p>
 
     <h2>Fragen und Probleme</h2>
